@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games Shop - A sua loja de games</title>
+    <link rel="stylesheet" href="style.css">
+    <!--Aplicando as fontes, Roboto e Bungee-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!---------------- Cabeçalho ---------------->
+    <header>
+        <div class="container">
+        <h1>Games Shop</h1>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#about">Sobre a loja</a>
+                    </li>
+                    <li>
+                        <a href="#contact">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section>
+        <!---------------- Seção Sobre a loja ---------------->
+        <div class="container">
+            <img class="store-front" src="./images/loja.jpg" alt="Faixada da loja">
+            <div id="about">
+                <h2>Sobre a loja</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, adipisci tempore delectus laborum quia sit iste exercitationem beatae dolores odit facere ex vel debitis soluta aliquam! Impedit sunt corporis odit?
+                </p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reiciendis aut alias excepturi quidem deleniti quae rem veniam, tempora dolor mollitia voluptates ab neque aliquam nobis fugiat, vero esse, placeat ut.</p>
+                <ul class="brands-list">
+                    <li><img src="./images/nintendo.png" alt="Nintendo"></li>
+                    <li><img src="./images/xbox.png" alt="Xbox"></li>
+                    <li><img src="./images/playstation.png" alt="Playstation"></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!---------------- Seção de Contato ---------------->
+    <section id="contact">
+        <div class="container">
+            <h2>Contato</h2>
+            <div class="contact-methods">
+                <div>
+                    <h3>Fale conosco</h3>
+                    <form>
+                        <input type="text" id="name" placeholder="Seu nome" required>
+                        <input type="email" id="e-mail" placeholder="Seu e-mail" required>
+                        <input type="tel" id="tel" placeholder="Seu telefone(opcional)">
+                        <textarea id="message" placeholder="Sua mensagem" required></textarea>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+                <div>
+                    <h3>Nos acompanhe</h3>
+                    <ul class="social-links">
+                        <li>
+                            <a href="#" title="Siga-nos no Instagram">
+                                <img src="./images/instagram.png" alt="Logo do Instagram">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" title="Siga-nos no Facebook">
+                                <img src="./images/facebook.png" alt="Logo do Facebook"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" title="Visite nosso canal no Youtube">
+                                <img src="./images/youtube.png" alt="Logo do Youtube">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Venha até nós</h3>
+                    <p>Rua JavaScript nº 124, Vila HTML - São Paulo - SP</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!---------------- Rodapé ---------------->
+    <footer>
+        <div class="container">
+            <p>
+                &copy; Games Shop - Todos os direitos reservados - 2025.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
